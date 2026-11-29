@@ -1,2 +1,2 @@
 # Python-For-Physicists
-Spme Python Code For Physicists
+Some Python Code For Physicists
